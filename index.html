@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>命理罗盘 - Bazi & Zi Wei Dou Shu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'mystic-dark': '#1a1025',
+              'mystic-purple': '#4a1d6a',
+              'mystic-gold': '#d4af37',
+              'mystic-red': '#8a1c1c',
+              'paper-bg': '#fdfbf7',
+            },
+            fontFamily: {
+              serif: ['"Noto Serif SC"', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Import html2pdf -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+      body {
+        font-family: 'Noto Serif SC', serif;
+        background-color: #1a1025;
+        color: #fdfbf7;
+      }
+      .scroll-bar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scroll-bar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      /* Custom vertical text utility */
+      .writing-vertical-lr {
+        writing-mode: vertical-lr;
+        text-orientation: upright;
+      }
+      /* PDF Generation Utilities */
+      .avoid-break {
+        page-break-inside: avoid;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lunar-javascript": "https://esm.sh/lunar-javascript@1.6.13"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

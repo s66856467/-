@@ -1,0 +1,5 @@
+{
+  "name": "Destiny Compass (命理罗盘)",
+  "description": "An advanced astrology application that calculates Chinese Bazi and Zi Wei Dou Shu charts based on birth details, offering insights into Period 9 (Li Huo) trends using AI.",
+  "requestFramePermissions": []
+}
